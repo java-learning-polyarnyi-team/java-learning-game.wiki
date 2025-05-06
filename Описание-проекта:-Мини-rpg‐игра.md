@@ -21,12 +21,7 @@
 
 # Структура классов
 
-Ключевые сущности:
-Пока только
-- `Character`
-- `Enemy`
-- `Loot`
-- `Room`
+Смотри [сюда](https://github.com/java-learning-polyarnyi-team/java-learning-game/wiki/%D0%A3%D0%BF%D1%80%D0%BE%D1%89%D1%91%D0%BD%D0%BD%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BE%D0%B2)
 
 # Этапы реализации (Roadmap)
 
